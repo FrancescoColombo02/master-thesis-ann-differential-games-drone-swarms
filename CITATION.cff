@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis."
+title: "An Application of Neural Networks to Differential Games of Drone Swarms"
+authors:
+  - family-names: Colombo
+    given-names: Francesco
+type: software
+repository-code: "https://github.com/FrancescoColombo02/drone-swarm-differential-games"
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "An Application of Neural Networks to Differential Games of Drone Swarms"
+  authors:
+    - family-names: Colombo
+      given-names: Francesco
+  institution:
+    name: "Politecnico di Milano"
+  thesis-type: "MSc thesis in Mathematical Engineering"
+  year: 2026
