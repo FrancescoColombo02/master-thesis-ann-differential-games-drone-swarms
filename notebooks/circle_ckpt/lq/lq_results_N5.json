@@ -1,0 +1,13 @@
+{
+ "N": 5,
+ "soc_coop_learned": 1793.1007080078125,
+ "soc_coop_exact": 1792.849853515625,
+ "soc_nash_learned": 2448.631591796875,
+ "soc_nash_exact": 2447.265869140625,
+ "soc_nash_openloop": 2447.248046875,
+ "rho_learned": 1.3655850900406907,
+ "rho_exact": 1.3650144011456098,
+ "rho_openloop": 1.3650044603992666,
+ "ctrl_err_coop": 0.015044853176085645,
+ "ctrl_err_nash": 0.014283349367018874
+}
